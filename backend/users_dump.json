@@ -1,0 +1,95 @@
+[
+  {
+    "_id": "6995619f332e8849a0692b6f",
+    "name": "harshith",
+    "email": "harsha@gmail.com",
+    "password": "$2a$10$alHOUAf1/5Ym3gRtEiujaOIHwadJnnbzmYCIrPQr.EFqjFJBEAS7a",
+    "role": "customer",
+    "createdAt": "2026-02-18T06:52:15.267Z",
+    "updatedAt": "2026-02-18T06:52:15.267Z",
+    "__v": 0
+  },
+  {
+    "_id": "699562be332e8849a0692b80",
+    "name": "organizer",
+    "email": "organizer@gmail.com",
+    "password": "$2a$10$8f8NQ3Sdho.4Vn2aSB5MvOr2WQMtsthM0CVGJaJXczScEsAQUb.TK",
+    "role": "organizer",
+    "createdAt": "2026-02-18T06:57:02.249Z",
+    "updatedAt": "2026-02-18T08:21:57.838Z",
+    "__v": 0
+  },
+  {
+    "_id": "6995768c9a486aa58efac581",
+    "name": "System Admin",
+    "email": "admin@gmail.com",
+    "password": "$2a$10$fIf46hFySo/6NgWnFr52XuDSq8o/oBMQu721Eo8oxOhc0NlNJ./Gq",
+    "role": "admin",
+    "createdAt": "2026-02-18T08:21:32.666Z",
+    "updatedAt": "2026-02-18T08:21:57.738Z",
+    "__v": 0
+  },
+  {
+    "_id": "69957793801d5a4ddc5daf57",
+    "name": "Sri ram",
+    "email": "user@gmail.com",
+    "password": "$2a$10$ChGhOZF2WaVdZ3UR0y0w4.RMMDJ6I8nGMUe4adg3PkgqvsonPzuBy",
+    "role": "customer",
+    "createdAt": "2026-02-18T08:25:55.620Z",
+    "updatedAt": "2026-02-18T08:25:55.620Z",
+    "__v": 0
+  },
+  {
+    "_id": "6995850bf6f1a9aacf4b652b",
+    "name": "deva",
+    "email": "deva@gmail.com",
+    "password": "$2a$10$dZYxyYSJ/OPY6OzuQzlT2esmHQ.1I4yGwhRkM/GvcTHSXeCBLx.Yu",
+    "role": "customer",
+    "createdAt": "2026-02-18T09:23:23.631Z",
+    "updatedAt": "2026-02-18T09:23:23.631Z",
+    "__v": 0
+  },
+  {
+    "_id": "69958845f6f1a9aacf4b7675",
+    "name": "sai",
+    "email": "sai@gmail.com",
+    "password": "$2a$10$StbEXxUmXEcD/t0FrRXWBOT4Z0ilM1Zb5mMTyHhs1Pd.S8Cs.tHaG",
+    "role": "customer",
+    "createdAt": "2026-02-18T09:37:09.218Z",
+    "updatedAt": "2026-02-18T09:37:09.218Z",
+    "__v": 0
+  },
+  {
+    "_id": "69958e222e716856b6f4ffc9",
+    "name": "sai",
+    "email": "sairam@gmail.com",
+    "password": "$2a$10$UHagYOtWqg9qhY/MNwht3eO8gEdoI0Hpx7jAHs9WXXRT8xvPhBsfa",
+    "role": "customer",
+    "createdAt": "2026-02-18T10:02:11.124Z",
+    "updatedAt": "2026-02-18T10:43:30.414Z",
+    "__v": 0,
+    "walletBalance": 1200
+  },
+  {
+    "_id": "69959830b6881a4104d22535",
+    "name": "mouni",
+    "email": "mouni@gmail.com",
+    "password": "$2a$10$b2Q4SrWlsH7SgFWU514s2u8oqPj49wrLIWxkHlivAYilDkH4OPTvW",
+    "role": "customer",
+    "walletBalance": 800,
+    "createdAt": "2026-02-18T10:45:04.540Z",
+    "updatedAt": "2026-02-19T03:25:53.966Z",
+    "__v": 0
+  },
+  {
+    "_id": "6997f961a8dcd2a2c4b05854",
+    "name": "kalyani",
+    "email": "kalyani@gmail.com",
+    "password": "$2a$10$NNWXc/81YXT8fPsLMf3f/.GDLbNAkkYxUvc6avsmjA4Vd0sRVg43K",
+    "role": "customer",
+    "walletBalance": 1200,
+    "createdAt": "2026-02-20T06:04:17.626Z",
+    "updatedAt": "2026-02-20T06:05:12.205Z",
+    "__v": 0
+  }
+]

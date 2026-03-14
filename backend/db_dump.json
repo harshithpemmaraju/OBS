@@ -1,0 +1,2160 @@
+{
+  "halls": [
+    {
+      "_id": "69956470332e8849a0692bd0",
+      "organizerId": "699562be332e8849a0692b80",
+      "name": "imax",
+      "address": "near kfc",
+      "location": "hyderabad,telangana",
+      "createdAt": "2026-02-18T07:04:16.223Z",
+      "updatedAt": "2026-02-19T03:23:40.002Z",
+      "__v": 0
+    },
+    {
+      "_id": "699566777aacfc8eb0baa894",
+      "organizerId": "699562be332e8849a0692b80",
+      "name": "salar",
+      "address": "tanuku",
+      "location": "tanuku",
+      "createdAt": "2026-02-18T07:12:55.690Z",
+      "updatedAt": "2026-02-18T07:12:55.690Z",
+      "__v": 0
+    }
+  ],
+  "screens": [
+    {
+      "_id": "699566937aacfc8eb0baa89c",
+      "hallId": "699566777aacfc8eb0baa894",
+      "name": "jaibalayya",
+      "totalSeats": 150,
+      "seatLayout": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa89e"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa89f"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a0"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a1"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a2"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a3"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a4"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a5"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a6"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a7"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a8"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8a9"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8aa"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ab"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ac"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa89d"
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ae"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8af"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b0"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b1"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b2"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b3"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b4"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b5"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b6"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b7"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b8"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8b9"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ba"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8bb"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8bc"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8ad"
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8be"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8bf"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c0"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c1"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c2"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c3"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c4"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c5"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c6"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c7"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c8"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8c9"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ca"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8cb"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8cc"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8bd"
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ce"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8cf"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d0"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d1"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d2"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d3"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d4"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d5"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d6"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d7"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d8"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8d9"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8da"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8db"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8dc"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8cd"
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8de"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8df"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e0"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e1"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e2"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e3"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e4"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e5"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e6"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e7"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e8"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8e9"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ea"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8eb"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ec"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8dd"
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ee"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ef"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f0"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f1"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f2"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f3"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f4"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f5"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f6"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f7"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f8"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8f9"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8fa"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8fb"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8fc"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8ed"
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8fe"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa8ff"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa900"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa901"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa902"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa903"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa904"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa905"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa906"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa907"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa908"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa909"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa90a"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa90b"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa90c"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa8fd"
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa90e"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa90f"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa910"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa911"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa912"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa913"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa914"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa915"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa916"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa917"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa918"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa919"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa91a"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa91b"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa91c"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa90d"
+        },
+        {
+          "row": "I",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa91e"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa91f"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa920"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa921"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa922"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa923"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa924"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa925"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa926"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa927"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa928"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa929"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa92a"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa92b"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa92c"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa91d"
+        },
+        {
+          "row": "J",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa92e"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa92f"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa930"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa931"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa932"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa933"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa934"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa935"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa936"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa937"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa938"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa939"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa93a"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa93b"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "699566937aacfc8eb0baa93c"
+            }
+          ],
+          "_id": "699566937aacfc8eb0baa92d"
+        }
+      ],
+      "createdAt": "2026-02-18T07:13:23.199Z",
+      "updatedAt": "2026-02-18T07:13:23.199Z",
+      "__v": 0
+    },
+    {
+      "_id": "699584aff6f1a9aacf4b62a6",
+      "hallId": "69956470332e8849a0692bd0",
+      "name": "screen 1",
+      "totalSeats": 180,
+      "seatLayout": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf2"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf3"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf4"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf5"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf6"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf7"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf8"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cf9"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cfa"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cfb"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cfc"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cfd"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cfe"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001cff"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d00"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001cf1"
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d02"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d03"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d04"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d05"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d06"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d07"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d08"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d09"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0a"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0b"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0c"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0d"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0e"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d0f"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d10"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d01"
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d12"
+            },
+            {
+              "number": 2,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d13"
+            },
+            {
+              "number": 3,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d14"
+            },
+            {
+              "number": 4,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d15"
+            },
+            {
+              "number": 5,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d16"
+            },
+            {
+              "number": 6,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d17"
+            },
+            {
+              "number": 7,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d18"
+            },
+            {
+              "number": 8,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d19"
+            },
+            {
+              "number": 9,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1a"
+            },
+            {
+              "number": 10,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1b"
+            },
+            {
+              "number": 11,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1c"
+            },
+            {
+              "number": 12,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1d"
+            },
+            {
+              "number": 13,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1e"
+            },
+            {
+              "number": 14,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d1f"
+            },
+            {
+              "number": 15,
+              "type": "Premium",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d20"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d11"
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d22"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d23"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d24"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d25"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d26"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d27"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d28"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d29"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d2f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d30"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d21"
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d32"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d33"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d34"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d35"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d36"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d37"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d38"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d39"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d3f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d40"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d31"
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d42"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d43"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d44"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d45"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d46"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d47"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d48"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d49"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d4f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d50"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d41"
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d52"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d53"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d54"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d55"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d56"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d57"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d58"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d59"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d5f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d60"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d51"
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d62"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d63"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d64"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d65"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d66"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d67"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d68"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d69"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d6f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d70"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d61"
+        },
+        {
+          "row": "I",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d72"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d73"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d74"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d75"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d76"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d77"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d78"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d79"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d7f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d80"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d71"
+        },
+        {
+          "row": "J",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d82"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d83"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d84"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d85"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d86"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d87"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d88"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d89"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d8f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d90"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d81"
+        },
+        {
+          "row": "K",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d92"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d93"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d94"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d95"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d96"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d97"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d98"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d99"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9a"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9b"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9c"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9d"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9e"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001d9f"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da0"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001d91"
+        },
+        {
+          "row": "L",
+          "seats": [
+            {
+              "number": 1,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da2"
+            },
+            {
+              "number": 2,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da3"
+            },
+            {
+              "number": 3,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da4"
+            },
+            {
+              "number": 4,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da5"
+            },
+            {
+              "number": 5,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da6"
+            },
+            {
+              "number": 6,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da7"
+            },
+            {
+              "number": 7,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da8"
+            },
+            {
+              "number": 8,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001da9"
+            },
+            {
+              "number": 9,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001daa"
+            },
+            {
+              "number": 10,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001dab"
+            },
+            {
+              "number": 11,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001dac"
+            },
+            {
+              "number": 12,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001dad"
+            },
+            {
+              "number": 13,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001dae"
+            },
+            {
+              "number": 14,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001daf"
+            },
+            {
+              "number": 15,
+              "type": "Standard",
+              "status": "Available",
+              "_id": "69971fc5c149006d7e001db0"
+            }
+          ],
+          "_id": "69971fc5c149006d7e001da1"
+        }
+      ],
+      "createdAt": "2026-02-18T09:21:51.272Z",
+      "updatedAt": "2026-02-19T14:35:49.514Z",
+      "__v": 0
+    }
+  ]
+}
